@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title> Home BrewVibe Café – Premium Coffee Experience in Islamabad</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="BrewVibe Café offers a premium coffee experience in Islamabad with artisanal brews, gourmet desserts, and an inviting atmosphere perfect for work and relaxation.">
+  <meta name="keywords" content="premium coffee Islamabad, artisanal café, best coffee in Islamabad, study café Islamabad, BrewVibe Café, specialty coffee, gourmet desserts, coffee shop Islamabad, Mocha Magic, Caramel Bliss Latte, signature cappuccino, Blueberry Muffin">
+  <meta name="author" content="BrewVibe Café Team">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="BrewVibe Café – Premium Coffee Experience in Islamabad">
+  <meta property="og:description" content="Experience artisanal coffee, gourmet desserts, and an inviting atmosphere at Islamabad's premier coffee destination.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.brewholevibe.com">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BrewVibe Café – Premium Coffee Experience in Islamabad">
+  <meta name="twitter:description" content="Indulge in artisanal coffee, gourmet desserts, and a cozy, creative atmosphere at BrewVibe Café.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24">
+
+  <!-- Favicon & Fonts -->
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/924/924514.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+</head>
+
+  <style>
+    :root {
+      --primary-brown: #5a3a28;
+      --light-brown: #8b6b4d;
+      --accent-gold: #d9c3a9;
+      --light-cream: #f5f3ef;
+      --dark-text: #3b2f2f;
+      --white: #ffffff;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--light-cream);
+      color: var(--dark-text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(rgba(90, 58, 40, 0.95), rgba(90, 58, 40, 0.9)), url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80') center/cover;
+      color: var(--white);
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    header h3 {
+      margin: 10px 0 20px;
+      font-weight: 400;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 500;
+      margin: 0 15px;
+      padding: 5px 0;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    nav a:after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: var(--accent-gold);
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent-gold);
+    }
+
+    nav a:hover:after {
+      width: 100%;
+    }
+
+    .hero-section {
+      position: relative;
+      height: 80vh;
+      min-height: 500px;
+      background: linear-gradient(rgba(90, 58, 40, 0.7), rgba(90, 58, 40, 0.5)), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+      margin-bottom: 60px;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      padding: 0 20px;
+    }
+
+    .hero-title {
+      font-family: 'Dancing Script', cursive;
+      font-size: 4rem;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+      line-height: 1.2;
+    }
+
+    .hero-subtitle {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+      opacity: 0.9;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background-color: var(--accent-gold);
+      color: var(--primary-brown);
+      padding: 14px 35px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      border: none;
+      cursor: pointer;
+    }
+
+    .cta-button:hover {
+      background-color: var(--white);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    }
+
+    .intro-section {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto 60px;
+      text-align: center;
+    }
+
+    .section-title {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3rem;
+      color: var(--primary-brown);
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    .section-title:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: var(--accent-gold);
+      margin: 10px auto;
+    }
+
+    .intro-text {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      line-height: 1.8;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin: 40px 0;
+    }
+
+    .feature-card {
+      background: var(--white);
+      padding: 30px 25px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+    }
+
+    .feature-icon {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: var(--primary-brown);
+      display: block;
+    }
+
+    .feature-card h3 {
+      color: var(--primary-brown);
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    .feature-card p {
+      color: var(--dark-text);
+      line-height: 1.6;
+    }
+
+    .signature-section {
+      background: var(--white);
+      padding: 80px 20px;
+      margin: 60px 0;
+      text-align: center;
+      position: relative;
+    }
+
+    .signature-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .signature-text {
+      font-size: 1.3rem;
+      line-height: 1.8;
+      margin-bottom: 30px;
+      color: var(--light-brown);
+    }
+
+    .highlight {
+      color: var(--primary-brown);
+      font-weight: 600;
+    }
+
+    .products-section {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto 80px;
+      text-align: center;
+    }
+
+    .slider-container {
+      position: relative;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      margin: 40px 0;
+      max-width: 900px;
+      height: 680px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .slider {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .slide {
+      min-width: 100%;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: var(--white);
+    }
+
+    .slide-image {
+  width: 400px;       /* fixed width */
+  height: 370px;      /* fixed height */
+  object-fit: cover;  /* crops neatly */
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+    .slide-content {
+      text-align: center;
+      max-width: 500px;
+    }
+
+    .slide-content h3 {
+      color: var(--primary-brown);
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+    }
+
+    .slide-content p {
+      color: var(--dark-text);
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    .price {
+      font-weight: 600;
+      color: var(--light-brown);
+      font-size: 1.3rem;
+    }
+
+    .slider-nav {
+      display: flex;
+      justify-content: center;
+      margin-top: 25px;
+      gap: 12px;
+    }
+
+    .slider-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .slider-dot.active {
+      background: var(--primary-brown);
+      transform: scale(1.3);
+    }
+
+    .view-menu {
+      display: inline-block;
+      margin-top: 20px;
+      color: var(--primary-brown);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 2px solid var(--accent-gold);
+      padding-bottom: 3px;
+      transition: all 0.3s ease;
+      font-size: 1.1rem;
+    }
+
+    .view-menu:hover {
+      color: var(--light-brown);
+      border-bottom-color: var(--light-brown);
+    }
+
+    footer {
+      margin-top: 70px;
+      background-color: var(--primary-brown);
+      color: var(--white);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .social-links {
+      margin-bottom: 20px;
+    }
+
+    .social-links a {
+      color: var(--white);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+      font-size: 1.1rem;
+    }
+
+    .social-links a:hover {
+      color: var(--accent-gold);
+    }
+
+    .copyright {
+      font-size: 1rem;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      
+      .hero-title {
+        font-size: 2.8rem;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.1rem;
+        padding: 0 10px;
+      }
+      
+      .section-title {
+        font-size: 2.5rem;
+      }
+      
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+      
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      
+      .hero-section {
+        height: 70vh;
+        min-height: 400px;
+      }
+      
+      .cta-button {
+        padding: 12px 25px;
+        font-size: 1rem;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      header {
+        padding: 20px 15px;
+      }
+      
+      .hero-title {
+        font-size: 2.2rem;
+      }
+      
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .intro-text, .signature-text {
+        font-size: 1.1rem;
+      }
+      
+      .slide-image {
+        height: 250px;
+      }
+
+      .footer-sitemap {
+  margin: 16px 0; /* 15px top and bottom spacing */
+  text-align: center; /* center the link */
+}
+
+.footer-sitemap a {
+  color: var(--accent-gold);
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.footer-sitemap a:hover {
+  color: var(--primary-brown);
+}
+
+    }
+  </style>
+<style type="text/css" id="operaUserStyle"></style></head>
+
+<body>
+
+  <header>
+    <h1>BrewVibe Café</h1>
+    <h3>Premium Coffee Experience in Islamabad</h3>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">Experience Coffee Perfected</h1>
+        <p class="hero-subtitle">Artisanal brews, gourmet desserts, and an atmosphere designed for connection and creativity</p>
+        <a href="menu.html" class="cta-button">Explore Our Menu</a>
+      </div>
+    </section>
+
+    <section class="intro-section">
+      <h2 class="section-title">Welcome to BrewVibe</h2>
+      <p class="intro-text">
+        At <span class="highlight">BrewVibe Café</span>, we believe that exceptional coffee is more than a beverage—it's an experience. 
+        From carefully sourced beans to our inviting atmosphere, every detail is crafted to create moments of connection, 
+        inspiration, and pure enjoyment.
+      </p>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feature-icon">☕</span>
+          <h3>Artisanal Coffee</h3>
+          <p>Expertly crafted beverages using premium, ethically sourced beans and precise brewing techniques.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🍰</span>
+          <h3>Gourmet Desserts</h3>
+          <p>Freshly baked pastries and desserts created daily by our talented pastry chefs.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🌿</span>
+          <h3>Inspired Atmosphere</h3>
+          <p>Thoughtfully designed spaces perfect for work, relaxation, or meaningful conversations.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🤝</span>
+          <h3>Community Focus</h3>
+          <p>A gathering place that fosters connection and supports local artists and creators.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="signature-section">
+      <div class="signature-content">
+        <h2 class="section-title">Our Signature Creations</h2>
+        <p class="signature-text">
+          Indulge in our <span class="highlight">Mocha Magic</span> and <span class="highlight">Caramel Bliss Latte</span>— 
+          customer favorites that perfectly balance rich coffee flavors with exquisite sweetness. 
+          Located in the heart of Islamabad, BrewVibe brings together exceptional taste, curated ambiance, 
+          and memorable experiences.
+        </p>
+        <a href="about.html" class="cta-button">Our Story</a>
+      </div>
+    </section>
+
+    <section class="products-section">
+      <h2 class="section-title">Featured Favorites</h2>
+      <p>Discover our most-loved creations. Visit our <a href="menu.html" class="view-menu">full menu</a> for complete offerings.</p>
+
+      <div class="slider-container">
+        <div class="slider">
+
+          <div class="slide">
+            <img src="https://th.bing.com/th/id/R.d502b1478b954fd903a84a23cc935231?rik=Rup5qqUCZ9ujFg&riu=http%3a%2f%2fcdn.yemek.com%2fmncrop%2f940%2f625%2fuploads%2f2015%2f04%2fcappucino.jpg&ehk=D2lgd9MUivEuTncLZK5SXBbVhq%2fEopYnN5b0GwKwQWM%3d&risl=&pid=ImgRaw&r=0" alt="Cappuccino" class="slide-image">
+            <div class="slide-content">
+              <h3>Signature Cappuccino</h3>
+              <p>Rich, creamy, and perfectly balanced with our exclusive espresso blend</p>
+              <div class="price">Rs. 550</div>
+            </div>
+          </div>
+
+          <div class="slide">
+            <img src="https://www.spoonfulofflavor.com/wp-content/uploads/2021/11/mocha-latte-recipe.jpg" alt="Mocha Magic" class="slide-image">
+            <div class="slide-content">
+              <h3>Mocha Magic</h3>
+              <p>An enchanting blend of premium chocolate and our signature espresso</p>
+              <div class="price">Rs. 620</div>
+            </div>
+          </div>
+
+          <div class="slide">
+            <img src="https://fullofplants.com/wp-content/uploads/2022/10/salted-caramel-latte-vegan-with-cashew-milk-ultra-creamy-coffee-beverage-thumb-3.jpg" alt="Caramel Latte" class="slide-image">
+            <div class="slide-content">
+              <h3>Caramel Bliss Latte</h3>
+              <p>Sweet caramel harmony with velvety steamed milk and espresso</p>
+              <div class="price">Rs. 590</div>
+            </div>
+          </div>
+
+          <div class="slide">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.2vYfQyvohMFVeqDqOdFWYwHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Blueberry Muffin" class="slide-image">
+            <div class="slide-content">
+              <h3>Blueberry Bliss Muffin</h3>
+              <p>Moist, flavorful muffin bursting with fresh blueberries</p>
+              <div class="price">Rs. 380</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-nav">
+          <div class="slider-dot active" data-index="0"></div>
+          <div class="slider-dot" data-index="1"></div>
+          <div class="slider-dot" data-index="2"></div>
+          <div class="slider-dot" data-index="3"></div>
+        </div>
+      </div>
+
+      <a href="menu.html" class="cta-button">View Full Menu</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="https://www.instagram.com/yousafzaii.__" target="_blank">Instagram</a>
+        <a href="https://www.facebook.com/brewholevibe" target="_blank">Facebook</a>
+        <a href="mailto:gemini987654@gmail.com">Email Us</a>
+      </div>
+      <p><a href="sitemap.html" style="color: var(--accent-gold); text-decoration: underline;">Sitemap</a></p>
+
+      <p class="copyright">© 2025 BrewVibe Café | Crafted with excellence in Islamabad</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const slider = document.querySelector('.slider');
+      const slides = document.querySelectorAll('.slide');
+      const dots = document.querySelectorAll('.slider-dot');
+      let currentIndex = 0;
+      let slideInterval;
+      
+      // Initialize slider
+      function showSlide(index) {
+        if (index < 0) index = slides.length - 1;
+        if (index >= slides.length) index = 0;
+        
+        slider.style.transform = `translateX(${-index * 100}%)`;
+        
+        // Update dots
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === index);
+        });
+        
+        currentIndex = index;
+      }
+      
+      // Dot click events
+      dots.forEach(dot => {
+        dot.addEventListener('click', function() {
+          const index = parseInt(this.getAttribute('data-index'));
+          showSlide(index);
+          resetAutoSlide();
+        });
+      });
+      
+      // Auto-slide function
+      function startAutoSlide() {
+        slideInterval = setInterval(() => {
+          showSlide(currentIndex + 1);
+        }, 5000);
+      }
+      
+      // Reset auto-slide timer
+      function resetAutoSlide() {
+        clearInterval(slideInterval);
+        startAutoSlide();
+      }
+      
+      // Initialize first slide and start auto-slide
+      showSlide(0);
+      startAutoSlide();
+      
+      // Pause auto-slide on hover
+      const sliderContainer = document.querySelector('.slider-container');
+      sliderContainer.addEventListener('mouseenter', () => {
+        clearInterval(slideInterval);
+      });
+      
+      sliderContainer.addEventListener('mouseleave', () => {
+        startAutoSlide();
+      });
+    });
+  </script>
+
+
+
+</body></html>

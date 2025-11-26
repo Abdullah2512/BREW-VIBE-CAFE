@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Menu BrewVibe Café Menu – Premium Coffee, Desserts & Specials</title>
+
+  <meta name="description" content="Explore BrewVibe Café's premium menu featuring artisanal coffee, gourmet desserts, and signature specialties in Islamabad.">
+  
+  <meta name="keywords" content="
+    BrewVibe Café menu, premium coffee Islamabad, gourmet desserts, artisanal café, signature drinks, Islamabad café,
+    coffee shop near me, coffee shop ideas, coffee shop marketing ideas, coffee shop menu ideas,
+    coffee shop names, coffee shop business plan, coffee shop drinks list, coffee shop slogans, coffee shop interior design ideas,
+    coffee shops near me, the coffee bean & tea leaf, coffee cafe near me, cafes near me, coffee beans, espresso, nescafe gold,
+    cappuccino, americano, coffee nearby, black coffee, latte, cold coffee, mocha, coffee types, royal cafe, matcha coffee,
+    terrace cafe, internet cafes near me, coffee spot near me, net cafe near me
+  ">
+
+  <meta name="author" content="BrewVibe Café Team">
+
+  <meta property="og:title" content="BrewVibe Café Menu – Premium Coffee, Desserts & Specials">
+  <meta property="og:description" content="Explore BrewVibe Café's handcrafted selection of artisanal coffees, gourmet desserts, and signature specialties in Islamabad.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/924/924514.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+  
+ <!-- Your existing styles here -->
+  <style>
+    :root {
+      --primary-brown: #5a3a28;
+      --light-brown: #8b6b4d;
+      --accent-gold: #d9c3a9;
+      --light-cream: #f5f3ef;
+      --dark-text: #3b2f2f;
+      --white: #ffffff;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--light-cream);
+      color: var(--dark-text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(90, 58, 40, 0.95), rgba(90, 58, 40, 0.9)), url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80') center/cover;
+      color: var(--white);
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    header h3 {
+      margin: 10px 0 20px;
+      font-weight: 400;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 500;
+      margin: 0 15px;
+      padding: 5px 0;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    nav a:after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: var(--accent-gold);
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent-gold);
+    }
+
+    nav a:hover:after {
+      width: 100%;
+    }
+
+    .menu-hero {
+      background: linear-gradient(rgba(90, 58, 40, 0.8), rgba(90, 58, 40, 0.7)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80') center/cover;
+      color: var(--white);
+      padding: 80px 20px;
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .menu-hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .menu-hero-title {
+      font-family: 'Dancing Script', cursive;
+      font-size: 4rem;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .menu-hero-subtitle {
+      font-size: 1.3rem;
+      opacity: 0.9;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .menu-section {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto 60px;
+      text-align: center;
+    }
+
+    .section-title {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3rem;
+      color: var(--primary-brown);
+      text-align: center;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    .section-title:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: var(--accent-gold);
+      margin: 10px auto;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      justify-items: center;
+    }
+
+    .menu-item {
+      background-color: var(--white);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s ease;
+      width: 100%;
+      max-width: 350px;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .menu-item-image {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .menu-item-content {
+      padding: 20px;
+      text-align: left;
+    }
+
+    .menu-item h3 {
+      color: var(--primary-brown);
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+      font-weight: 600;
+    }
+
+    .menu-item p {
+      color: var(--dark-text);
+      margin-bottom: 15px;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .price {
+      color: var(--light-brown);
+      font-weight: 600;
+      font-size: 1.2rem;
+      display: block;
+      text-align: right;
+    }
+
+    .category-tabs {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .category-tab {
+      background: var(--white);
+      border: 2px solid var(--accent-gold);
+      color: var(--primary-brown);
+      padding: 10px 20px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .category-tab.active {
+      background: var(--primary-brown);
+      color: var(--white);
+      border-color: var(--primary-brown);
+    }
+
+    .category-tab:hover:not(.active) {
+      background: var(--accent-gold);
+    }
+
+    .menu-category {
+      display: none;
+      animation: fadeIn 0.5s ease;
+    }
+
+    .menu-category.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+   .seasonal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* responsive columns */
+  gap: 25px;           /* space between boxes */
+  margin-top: 40px;
+}
+
+.seasonal-item {
+  background: var(--light-cream);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+.seasonal-content p {
+  text-align: center;
+  max-width: 700px; /* optional: keeps paragraph from being too wide */
+  margin: 0 auto 30px; /* centers and adds bottom spacing */
+  font-size: 1.1rem; /* optional: adjust size */
+  color: var(--dark-text);
+}
+
+.seasonal-item:hover {
+  transform: translateY(-5px);
+}
+
+.seasonal-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.seasonal-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: var(--primary-brown);
+}
+
+.seasonal-item h4 {
+  color: var(--primary-brown);
+  margin-bottom: 10px;
+}
+
+.seasonal-item p {
+  font-size: 0.95rem;
+  color: var(--dark-text);
+}
+
+    
+
+    footer {
+      margin-top: 70px;
+      background-color: var(--primary-brown);
+      color: var(--white);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .social-links {
+      margin-bottom: 20px;
+    }
+
+    .social-links a {
+      color: var(--white);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+      font-size: 1.1rem;
+    }
+
+    .social-links a:hover {
+      color: var(--accent-gold);
+    }
+
+    .copyright {
+      font-size: 1rem;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      
+      .menu-hero-title {
+        font-size: 2.8rem;
+      }
+      
+      .section-title {
+        font-size: 2.5rem;
+      }
+      
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+      
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .category-tabs {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .category-tab {
+        width: 200px;
+        text-align: center;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      header {
+        padding: 20px 15px;
+      }
+      
+      .menu-hero-title {
+        font-size: 2.2rem;
+      }
+      
+      .section-title {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>BrewVibe Café</h1>
+    <h3>Premium Coffee Experience</h3>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="menu-hero">
+    <div class="menu-hero-content">
+      <h1 class="menu-hero-title">Our Menu</h1>
+      <p class="menu-hero-subtitle">Discover our handcrafted selection of artisanal coffees, gourmet desserts, and signature specialties</p>
+    </div>
+  </section>
+
+  <main>
+    <div class="category-tabs">
+      <div class="category-tab active" data-category="coffee">Coffee Collection</div>
+      <div class="category-tab" data-category="desserts">Desserts</div>
+      <div class="category-tab" data-category="specials">Specials</div>
+      <div class="category-tab" data-category="seasonal">Seasonal Favorites</div>
+    </div>
+
+    <section class="menu-category active" id="coffee">
+      <div class="menu-section">
+        <h2 class="section-title">Coffee Collection</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="https://yummynotes.net/wp-content/uploads/2021/10/Homemade-Caramel-Latte-Recipe-2.jpg" alt="Caramel Latte" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Caramel Bliss Latte</h3>
+              <p>Sweet caramel blended with smooth espresso and velvety steamed milk, topped with caramel drizzle.</p>
+              <span class="price">Rs. 590</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <img src="https://www.spoonfulofflavor.com/wp-content/uploads/2021/11/mocha-latte-recipe.jpg" alt="Mocha Magic" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Mocha Magic</h3>
+              <p>Rich chocolate flavor perfectly balanced with premium espresso and frothy milk.</p>
+              <span class="price">Rs. 620</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <img src="https://thelittlestcrumb.com/wp-content/uploads/salted-caramel-macchiato-featured-image-1-1024x1024.jpg" alt="Cappuccino" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Signature Cappuccino</h3>
+              <p>Classic Italian espresso topped with a creamy milk foam layer and cocoa dusting.</p>
+              <span class="price">Rs. 550</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Cold Brew" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Artisan Cold Brew</h3>
+              <p>Slow-steeped for 18 hours for a smooth, rich flavor with low acidity.</p>
+              <span class="price">Rs. 520</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <img src="https://as1.ftcdn.net/v2/jpg/07/15/80/00/1000_F_715800075_4OkZUDcT03ZguMv8ODXCK18CwTOObXjE.jpg" alt="Flat White" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Flat White</h3>
+              <p>Velvety microfoam over a double ristretto shot for a rich, creamy texture.</p>
+              <span class="price">Rs. 580</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <img src="https://i.etsystatic.com/37970693/r/il/9beb37/4344401345/il_794xN.4344401345_o8gj.jpg" alt="Turkish Coffee" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Traditional Turkish Coffee</h3>
+              <p>Authentic preparation with finely ground beans and traditional serving style.</p>
+              <span class="price">Rs. 480</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-category" id="desserts">
+      <div class="menu-section">
+        <h2 class="section-title">Gourmet Desserts</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.2vYfQyvohMFVeqDqOdFWYwHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Blueberry Muffin" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Blueberry Bliss Muffin</h3>
+              <p>Freshly baked soft muffin filled with juicy blueberries and a hint of lemon zest.</p>
+              <span class="price">Rs. 380</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Chocolate Cake" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Decadent Chocolate Cake</h3>
+              <p>Moist and rich chocolate cake layered with smooth ganache frosting.</p>
+              <span class="price">Rs. 450</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <img src="https://bestdessertrecipe.com/wp-content/uploads/2023/11/image0_0-54.jpg" alt="Cheesecake" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Classic New York Cheesecake</h3>
+              <p>Silky smooth cheesecake with a buttery biscuit base and berry compote.</p>
+              <span class="price">Rs. 500</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <img src="https://www.wellseasonedstudio.com/wp-content/uploads/2023/11/Italian-tiramisu-on-a-plate-with-cocoa-powder-and-chocolate-shavings.jpg" alt="Tiramisu" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Traditional Tiramisu</h3>
+              <p>Layers of coffee-soaked ladyfingers and mascarpone cream, dusted with cocoa.</p>
+              <span class="price">Rs. 520</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.PN0G6HCZ-5Nv2jrkhkfX1gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Croissant" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Butter Croissant</h3>
+              <p>Flaky, buttery pastry made with traditional French techniques.</p>
+              <span class="price">Rs. 320</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <img src="https://thumbs.dreamstime.com/z/assorted-french-macarons-box-assortment-fresh-packaged-pretty-white-wooden-blue-tissue-rustic-table-144483319.jpg" alt="Macarons" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>French Macarons</h3>
+              <p>Delicate almond meringue cookies with ganache filling in assorted flavors.</p>
+              <span class="price">Rs. 1400 (box of 12)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-category" id="specials">
+      <div class="menu-section">
+        <h2 class="section-title">Signature Specials</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <span class="special-badge">Popular</span>
+            <img src="https://sarahscoopeats.com/wp-content/uploads/2023/09/coffee-brownie-recipe.jpg" alt="Cold Brew Combo" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Cold Brew Combo</h3>
+              <p>Chilled cold brew coffee served with a decadent mini brownie bite.</p>
+              <span class="price">Rs. 750</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <span class="special-badge">Best Value</span>
+            <img src="https://img.freepik.com/premium-photo/croissant-cappuccino-perfect-morning-duo_198067-922.jpg" alt="Coffee & Croissant" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Breakfast Duo</h3>
+              <p>Hot cappuccino paired with a freshly baked buttery croissant.</p>
+              <span class="price">Rs. 800</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <span class="special-badge">New</span>
+            <img src="https://insanelygoodrecipes.com/wp-content/uploads/2023/01/Affogato-3.jpg" alt="Affogato" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3>Affogato</h3>
+              <p>Vanilla gelato drowned in a shot of hot espresso - the perfect dessert coffee.</p>
+              <span class="price">Rs. 680</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seasonal-section">
+  <div class="seasonal-content">
+    <h2 class="section-title">Seasonal Favorites</h2>
+    <p>Discover our rotating selection of seasonal specialties crafted with the finest ingredients</p>
+    
+    <div class="seasonal-grid">
+      
+      <div class="seasonal-item">
+        <img src="https://th.bing.com/th/id/OIP.NL9HNkEcyy897AnoxFnmhgHaJ_?w=195&h=263&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Pumpkin Spice Latte" class="seasonal-img">
+        <h4>Pumpkin Spice Latte</h4>
+        <p>Available September - November</p>
+      </div>
+      
+      <div class="seasonal-item">
+        <img src="https://www.forkinthekitchen.com/wp-content/uploads/2022/12/221201.peppermint.mocha_.latte-7441.jpg" alt="Peppermint Mocha" class="seasonal-img">
+        <h4>Peppermint Mocha</h4>
+        <p>Available December - January</p>
+      </div>
+
+      <div class="seasonal-item">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.TZq-8pKLHTth3NaPvwEMmQHaJ9?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Rose Cardamom Latte" class="seasonal-img">
+        <h4>Rose Cardamom Latte</h4>
+        <p>Available February - March</p>
+      </div>
+      
+      <div class="seasonal-item">
+        <img src="https://yourdreamcoffee.com/wp-content/uploads/2021/08/strawberry-cold-brew-768x1024.jpeg" alt="Strawberry Cold Brew" class="seasonal-img">
+        <h4>Strawberry Cold Brew</h4>
+        <p>Available April - June</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="https://www.instagram.com/yousafzaii.__" target="_blank">Instagram</a>
+        <a href="https://www.facebook.com/brewholevibe" target="_blank">Facebook</a>
+        <a href="mailto:gemini987654@gmail.com">Email Us</a>
+      </div>
+      <p class="copyright">© 2025 BrewVibe Café | Crafted with excellence in Islamabad</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const tabs = document.querySelectorAll('.category-tab');
+      const categories = document.querySelectorAll('.menu-category');
+      
+      tabs.forEach(tab => {
+        tab.addEventListener('click', function() {
+          const categoryId = this.getAttribute('data-category');
+          
+          // Update active tab
+          tabs.forEach(t => t.classList.remove('active'));
+          this.classList.add('active');
+          
+          // Show selected category
+          categories.forEach(category => {
+            category.classList.remove('active');
+            if (category.id === categoryId) {
+              category.classList.add('active');
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,421 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog BrewVibe Café – Story, Vision & Team</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Learn about BrewVibe Café – Islamabad's premier coffee destination offering artisanal brews, gourmet desserts, signature coffees, and exceptional experiences.">
+  <meta name="keywords" content="BrewVibe Café Islamabad, about BrewVibe Café, coffee shop story, best café Islamabad, coffee culture Pakistan, specialty coffee Islamabad, artisanal café, gourmet desserts, Mocha Magic, Caramel Bliss Latte, signature cappuccino, Blueberry Muffin, café team, community café">
+  <meta name="author" content="BrewVibe Café Team">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="About BrewVibe Café – Our Story & Vision">
+  <meta property="og:description" content="BrewVibe Café brings together coffee, community, and comfort. Learn our story, mission, and what makes us Islamabad's favorite café.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.brewholevibe.com/about.html">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About BrewVibe Café – Story, Vision & Team">
+  <meta name="twitter:description" content="Discover BrewVibe Café’s story, vision, and offerings. Experience artisanal coffee, gourmet desserts, and a community-focused café in Islamabad.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24">
+
+  <!-- Favicon & Fonts -->
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/924/924514.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+</head>
+
+  <style>
+    :root {
+      --primary-brown: #5a3a28;
+      --light-brown: #8b6b4d;
+      --accent-gold: #d9c3a9;
+      --light-cream: #f5f3ef;
+      --dark-text: #3b2f2f;
+      --white: #ffffff;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--light-cream);
+      color: var(--dark-text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(90, 58, 40, 0.9), rgba(90, 58, 40, 0.8)), url('https://images.unsplash.com/photo-1445116572660-236099ec97a0') center/cover;
+      color: var(--white);
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    header h3 {
+      margin: 10px 0 20px;
+      font-weight: 400;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 500;
+      margin: 0 15px;
+      padding: 5px 0;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    nav a:after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: var(--accent-gold);
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent-gold);
+    }
+
+    nav a:hover:after {
+      width: 100%;
+    }
+
+    .about-section {
+      width: 90%;
+      max-width: 1100px;
+      margin: 50px auto;
+      background-color: var(--white);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .section-title {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.8rem;
+      color: var(--primary-brown);
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    .section-title:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: var(--accent-gold);
+      margin: 10px auto;
+    }
+
+    .about-section h3 {
+      margin-top: 35px;
+      font-size: 1.5rem;
+      color: var(--primary-brown);
+      font-weight: 600;
+      border-left: 4px solid var(--accent-gold);
+      padding-left: 15px;
+    }
+
+    .blog-img {
+      width: 100%;
+      border-radius: 10px;
+      margin: 30px 0;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .blog-img:hover {
+      transform: scale(1.01);
+    }
+
+    .img-caption {
+      text-align: center;
+      font-style: italic;
+      color: var(--light-brown);
+      margin-top: -25px;
+      margin-bottom: 30px;
+      font-size: 0.9rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 15px;
+    }
+
+    li {
+      margin-bottom: 12px;
+      position: relative;
+      padding-left: 25px;
+    }
+
+    li:before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--primary-brown);
+      font-weight: bold;
+    }
+
+    .emoji {
+      font-size: 18px;
+      margin-right: 8px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin: 30px 0;
+    }
+
+    .feature-card {
+      background: var(--light-cream);
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .feature-card h4 {
+      color: var(--primary-brown);
+      margin-bottom: 15px;
+      font-size: 1.2rem;
+    }
+
+    .feature-icon {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      margin-top: 70px;
+      background-color: var(--primary-brown);
+      color: var(--white);
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .social-links {
+      margin-bottom: 20px;
+    }
+
+    .social-links a {
+      color: var(--white);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .social-links a:hover {
+      color: var(--accent-gold);
+    }
+
+    .copyright {
+      font-size: 0.95rem;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      
+      .about-section {
+        padding: 25px;
+        width: 95%;
+      }
+      
+      .section-title {
+        font-size: 2.2rem;
+      }
+      
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+<style type="text/css" id="operaUserStyle"></style></head>
+
+<body>
+
+  <header>
+    <h1>BrewVibe Café</h1>
+    <h3>Crafting Exceptional Coffee Experiences</h3>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="about-section">
+      <img class="blog-img" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24" alt="Elegant interior of BrewVibe Café">
+      <p class="img-caption">Our welcoming space designed for comfort and connection</p>
+
+      <h2 class="section-title">Our Story</h2>
+      <p>
+        Founded in 2018, BrewVibe Café emerged from a simple passion: to create Islamabad's premier destination for exceptional coffee and meaningful connections. What began as a dream to share our love for artisanal brewing has evolved into a beloved community hub where every detail is crafted with intention.
+      </p>
+
+      <img class="blog-img" src="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb" alt="Artisan coffee preparation">
+      <p class="img-caption">Our baristas meticulously prepare each beverage with precision</p>
+
+      <h2 class="section-title">The BrewVibe Experience</h2>
+      <p>At BrewVibe, we believe that exceptional coffee is an art form, and every cup tells a story of craftsmanship and care.</p>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">☕</div>
+          <h4>Specialty Coffee</h4>
+          <p>Single-origin beans ethically sourced and expertly roasted</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🍰</div>
+          <h4>Gourmet Desserts</h4>
+          <p>Artisanal pastries crafted daily by our talented pastry chefs</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌿</div>
+          <h4>Inspired Ambiance</h4>
+          <p>Thoughtfully designed spaces for work, connection, and relaxation</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🤝</div>
+          <h4>Community Focus</h4>
+          <p>Regular events showcasing local artists and creators</p>
+        </div>
+      </div>
+
+      <img class="blog-img" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" alt="Coffee beans and brewing equipment">
+      <p class="img-caption">Our commitment to quality begins with sourcing the finest beans</p>
+
+      <h2 class="section-title">Our Offerings</h2>
+
+      <h3>Coffee Selections</h3>
+      <ul>
+        <li>Signature BrewVibe Espresso Blend</li>
+        <li>Single-Origin Pour Over Selections</li>
+        <li>Handcrafted Latte Art Specialties</li>
+        <li>Seasonal Signature Creations</li>
+        <li>Cold Brew &amp; Nitro Infusions</li>
+      </ul>
+
+      <h3>Beyond Coffee</h3>
+      <ul>
+        <li>Premium Loose-Leaf Teas</li>
+        <li>Ceremonial-Grade Matcha Preparations</li>
+        <li>House-Made Syrups &amp; Flavor Infusions</li>
+        <li>Fresh-Pressed Juices &amp; Wellness Elixirs</li>
+      </ul>
+
+      <img class="blog-img" src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e" alt="Artfully presented desserts">
+      <p class="img-caption">Our pastry chef creates desserts that are both visually stunning and delicious</p>
+
+      <h3>Artisanal Pastries &amp; Desserts</h3>
+      <ul>
+        <li>Seasonal Fruit Tarts &amp; Galettes</li>
+        <li>Decadent Chocolate Confections</li>
+        <li>Traditional Baklava &amp; Middle Eastern Sweets</li>
+        <li>Gluten-Free &amp; Vegan Options</li>
+      </ul>
+
+      <img class="blog-img" src="https://images.unsplash.com/photo-1542181961-9590d0c79dab" alt="People collaborating in a café setting">
+      <p class="img-caption">Our space is designed to foster creativity and connection</p>
+
+      <h2 class="section-title">Our Community</h2>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h4>Remote Professionals</h4>
+          <p>Dedicated workstations with premium connectivity</p>
+        </div>
+        <div class="feature-card">
+          <h4>Creative Minds</h4>
+          <p>Inspirational environment for artists and thinkers</p>
+        </div>
+        <div class="feature-card">
+          <h4>Social Gatherings</h4>
+          <p>Perfect setting for meaningful conversations</p>
+        </div>
+        <div class="feature-card">
+          <h4>Business Meetings</h4>
+          <p>Professional yet relaxed atmosphere for productive discussions</p>
+        </div>
+      </div>
+
+      <img class="blog-img" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0" alt="BrewVibe Café counter and barista">
+      <p class="img-caption">Our team is dedicated to creating memorable experiences for every guest</p>
+
+      <h2 class="section-title">Visit Us</h2>
+      <p>
+        We invite you to experience the BrewVibe difference. Whether you're seeking the perfect espresso, a productive workspace, or simply a moment of tranquility, our doors are open.
+      </p>
+
+      <div style="background: var(--light-cream); padding: 25px; border-radius: 10px; margin-top: 30px;">
+        <p><strong>Location:</strong> F-7 Markaz, Islamabad</p>
+        <p><strong>Hours:</strong> Monday-Sunday: 7:00 AM – 11:00 PM</p>
+        <p><strong>Contact:</strong> +92 51 123 4567 | hello@brewholevibe.com</p>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="https://www.instagram.com/yousafzaii.__" target="_blank">Instagram</a>
+        <a href="https://www.facebook.com/brewholevibe" target="_blank">Facebook</a>
+        <a href="mailto:gemini987654@gmail.com">Email Us</a>
+      </div>
+      <p class="copyright">© 2025 BrewVibe Café | Crafted with excellence in Islamabad</p>
+    </div>
+  </footer>
+
+
+
+</body></html>

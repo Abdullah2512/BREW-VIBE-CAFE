@@ -1,0 +1,495 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact BrewVibe Café – Get in Touch</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Contact BrewVibe Café in Islamabad for inquiries, feedback, or bookings. Visit us, call us, or send us a message – experience the best coffee and community café in town.">
+  <meta name="keywords" content="contact BrewVibe Café, café Islamabad contact, coffee shop phone number, email BrewVibe Café, café location Islamabad, bookings BrewVibe Café, specialty coffee contact, community café Islamabad, customer inquiries">
+  <meta name="author" content="BrewVibe Café Team">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Contact BrewVibe Café – Get in Touch">
+  <meta property="og:description" content="Reach out to BrewVibe Café for inquiries, feedback, or bookings. Visit, call, or message us and enjoy Islamabad’s premier specialty coffee experience.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.brewholevibe.com/contact.html">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact BrewVibe Café – Get in Touch">
+  <meta name="twitter:description" content="Send us a message, call, or visit BrewVibe Café in Islamabad for all inquiries, bookings, and feedback. Enjoy specialty coffee and a community-centered café experience.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24">
+
+  <!-- Favicon & Fonts -->
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/924/924514.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<style>
+    :root {
+      --primary-brown: #5a3a28;
+      --light-brown: #8b6b4d;
+      --accent-gold: #d9c3a9;
+      --light-cream: #f5f3ef;
+      --dark-text: #3b2f2f;
+      --white: #ffffff;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--light-cream);
+      color: var(--dark-text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(90, 58, 40, 0.9), rgba(90, 58, 40, 0.8)), url('https://images.unsplash.com/photo-1445116572660-236099ec97a0') center/cover;
+      color: var(--white);
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    header h3 {
+      margin: 10px 0 20px;
+      font-weight: 400;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 500;
+      margin: 0 15px;
+      padding: 5px 0;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    nav a:after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: var(--accent-gold);
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent-gold);
+    }
+
+    nav a:hover:after {
+      width: 100%;
+    }
+
+    .contact-section {
+      width: 90%;
+      max-width: 1100px;
+      margin: 50px auto;
+      background-color: var(--white);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .section-title {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.8rem;
+      color: var(--primary-brown);
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    .section-title:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: var(--accent-gold);
+      margin: 10px auto;
+    }
+
+    .contact-intro {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-top: 30px;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group label {
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: var(--primary-brown);
+    }
+
+    .form-control {
+      padding: 12px 15px;
+      border: 1px solid #e0d6c8;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: 'Poppins', sans-serif;
+      transition: all 0.3s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent-gold);
+      box-shadow: 0 0 0 2px rgba(217, 195, 169, 0.3);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 150px;
+    }
+
+    .submit-btn {
+      background-color: var(--primary-brown);
+      color: var(--white);
+      border: none;
+      padding: 14px 25px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 10px;
+    }
+
+    .submit-btn:hover {
+      background-color: var(--light-brown);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .contact-info {
+      background: var(--light-cream);
+      padding: 30px;
+      border-radius: 10px;
+      height: fit-content;
+    }
+
+    .contact-info h3 {
+      color: var(--primary-brown);
+      margin-bottom: 25px;
+      font-size: 1.5rem;
+      text-align: center;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+    }
+
+    .contact-icon {
+      background: var(--primary-brown);
+      color: var(--white);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-text h4 {
+      color: var(--primary-brown);
+      margin-bottom: 5px;
+    }
+
+    .contact-text p {
+      color: var(--dark-text);
+    }
+
+    .contact-text a {
+      color: var(--light-brown);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .contact-text a:hover {
+      color: var(--primary-brown);
+      text-decoration: underline;
+    }
+
+    .map-container {
+      margin-top: 50px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: 0;
+      display: block;
+    }
+
+    .hours-section {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .hours-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .hour-item {
+      background: var(--light-cream);
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .hour-item.active {
+      background: var(--accent-gold);
+    }
+
+    .hour-day {
+      font-weight: 600;
+      color: var(--primary-brown);
+    }
+
+    footer {
+      margin-top: 70px;
+      background-color: var(--primary-brown);
+      color: var(--white);
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .social-links {
+      margin-bottom: 20px;
+    }
+
+    .social-links a {
+      color: var(--white);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .social-links a:hover {
+      color: var(--accent-gold);
+    }
+
+    .copyright {
+      font-size: 0.95rem;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      
+      .contact-section {
+        padding: 25px;
+        width: 95%;
+      }
+      
+      .section-title {
+        font-size: 2.2rem;
+      }
+      
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+      
+      .contact-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+    }
+  </style>
+  <body>
+
+  <header>
+    <h1>BrewVibe Café</h1>
+    <h3>Get In Touch</h3>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <h2 class="section-title">Contact Us</h2>
+      
+      <div class="contact-intro">
+        <p>We'd love to hear from you! Whether you have questions about our menu, want to provide feedback, or are interested in hosting an event at our café, our team is here to help.</p>
+      </div>
+
+      <div class="contact-container">
+        <div class="contact-form">
+          <h3>Send Us a Message</h3>
+          <form action="#" method="post">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required="">
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="your.email@example.com" required="">
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-control" placeholder="What is your message about?">
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" class="form-control" placeholder="Please share your thoughts, questions, or feedback..." required=""></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+
+        <div class="contact-info">
+          <h3>Visit Our Café</h3>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-text">
+                <h4>Address</h4>
+                <p>F-7 Markaz, Jinnah Avenue<br>Islamabad, Pakistan</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div class="contact-text">
+                <h4>Phone</h4>
+                <p><a href="tel:+92511234567">+92 51 123 4567</a></p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div class="contact-text">
+                <h4>Email</h4>
+                <p><a href="mailto:hello@brewholevibe.com">hello@brewholevibe.com</a></p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">🕒</div>
+              <div class="contact-text">
+                <h4>Opening Hours</h4>
+                <p>Monday - Sunday: 7:00 AM – 11:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hours-section">
+        <h3>Our Weekly Schedule</h3>
+        <div class="hours-grid">
+          <div class="hour-item active">
+            <div class="hour-day">Monday - Friday</div>
+            <div>7:00 AM - 11:00 PM</div>
+          </div>
+          <div class="hour-item">
+            <div class="hour-day">Saturday</div>
+            <div>7:00 AM - 12:00 AM</div>
+          </div>
+          <div class="hour-item">
+            <div class="hour-day">Sunday</div>
+            <div>8:00 AM - 11:00 PM</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3319.716835503595!2d73.04788931520864!3d33.72941378069734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbfd15a7c55c1%3A0x6b5e7b4c8e3f5b1a!2sF-7%20Markaz%2C%20Islamabad%2C%20Islamabad%20Capital%20Territory%2C%20Pakistan!5e0!3m2!1sen!2s!4v1642345678901!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="https://www.instagram.com/yousafzaii.__" target="_blank">Instagram</a>
+        <a href="https://www.facebook.com/brewholevibe" target="_blank">Facebook</a>
+        <a href="mailto:gemini987654@gmail.com">Email Us</a>
+      </div>
+      <p class="copyright">© 2025 BrewVibe Café | Crafted with excellence in Islamabad</p>
+    </div>
+  </footer>
+
+
+
+</body>
+</html>
